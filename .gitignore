@@ -1,0 +1,10 @@
+.godot/
+build/
+originals/
+*.tmp
+.vscode/
+__pycache__/
+*.pyc
+.env
+.env.*
+export_credentials.cfg
